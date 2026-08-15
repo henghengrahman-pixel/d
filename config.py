@@ -5,7 +5,7 @@ BOT_TOKEN = "7867931574:AAH1xHAe8gChvRvRsZrT8no4Oxo4FwMjg4Y"
 
 # Daftar channel yang akan dikirimi postingan otomatis
 CHANNELS = [
-    "@prediksiomtogel",
+    "@omtogel_info",
     "@OMTOGEL",
     "@Omtogeljppastibayar"  # ✅ Channel tambahan sudah ditambahkan di sini
 ]

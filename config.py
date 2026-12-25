@@ -16,7 +16,7 @@ ADMIN_ID = 6918801560
 # Tombol CTA di setiap postingan
 BUTTONS = {
     "play": "🎮 MAINKAN SEKARANG DI OMTOGEL",
-    "play_url": "https://omtogelofficial.shop/logindisini",
+    "play_url": "https://kencana.ink/masuk",
     "promo": "˗ˏˋ ☏ ˎˊ˗ CS OMTOGEL ",
     "promo_url": "https://layanancsomtogel.xyz/"
 }
